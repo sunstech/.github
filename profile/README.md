@@ -43,19 +43,6 @@ Ataşehir, İstanbul'da 2025'te dört kurucu ortakla yola çıktık. Bugün 8–
   <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,nodejs,nestjs,laravel,php,dotnet,flutter,dart,postgres,mysql,redis,docker,nginx,linux,githubactions&perline=9" alt="Tech stack" />
 </p>
 
-## 📦 Açık kaynak
-
-Projelerimize hızlı başlamak için kullandığımız başlangıç şablonlarını herkese açık paylaşıyoruz:
-
-| Depo | Alan |
-|---|---|
-| [template-frontend](https://github.com/sunstech/template-frontend) | Frontend başlangıç şablonu |
-| [template-backend-node](https://github.com/sunstech/template-backend-node) | Node.js backend şablonu |
-| [template-php](https://github.com/sunstech/template-php) | PHP şablonu |
-| [template-dotnet](https://github.com/sunstech/template-dotnet) | .NET şablonu |
-| [template-flutter](https://github.com/sunstech/template-flutter) | Flutter mobil şablonu |
-| [laravel-ops](https://github.com/sunstech/laravel-ops) | Laravel operasyon araçları |
-
 ## ✅ Nasıl çalışıyoruz?
 
 - ⚡ Lighthouse 95+ hedefi
